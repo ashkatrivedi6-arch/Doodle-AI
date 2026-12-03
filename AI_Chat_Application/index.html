@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doodle AI - Chat Assistant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="page-wrapper">
+
+    <header class="topbar">
+
+        <button type="button" id="historyToggle" class="history-toggle"
+            aria-label="Open chat history" aria-expanded="false" title="Chat History">
+            ☰
+        </button>
+
+        <a href="#" class="brand">
+            <span class="logo">D</span>
+            <span>Doodle AI</span>
+        </a>
+
+        <nav class="navigation" aria-label="Main navigation">
+            <a href="#chat" class="active">Play</a>
+            <a href="#instructions">Learn</a>
+        </nav>
+
+        <button type="button" id="newChatTopBtn" class="top-cta">
+            + New Chat
+        </button>
+
+    </header>
+
+    <div id="historyOverlay" class="history-overlay"></div>
+
+    <aside id="historySidebar" class="history-sidebar"
+        aria-label="Chat history" aria-hidden="true">
+
+        <div class="sidebar-header">
+            <h2>Chat History</h2>
+
+            <button type="button" id="closeHistoryBtn"
+                class="close-history" aria-label="Close chat history">
+                ×
+            </button>
+        </div>
+
+        <button type="button" id="newChatBtn" class="new-chat-button">
+            + New Chat
+        </button>
+
+        <div class="sidebar-label">RECENT CONVERSATIONS</div>
+
+        <div id="historyList" class="history-list">
+            <p class="empty-history">No previous conversations yet.</p>
+        </div>
+
+    </aside>
+
+    <section class="hero">
+
+        <div class="hero-content">
+            <span class="eyebrow">YOUR FRIENDLY AI COMPANION ✨</span>
+
+            <h1>
+                Learning is a
+                <span>party!</span>
+            </h1>
+
+            <p>
+                Ask questions, explore ideas and learn
+                something new with your little AI buddy.
+            </p>
+        </div>
+
+        <div class="hero-decoration">✦</div>
+
+    </section>
+
+    <main class="chat-section" id="chat">
+
+        <div class="section-heading">
+            <div>
+                <h2>Let's have a chat!</h2>
+                <p>Ask me anything. I'm all ears!</p>
+            </div>
+
+            <span class="status-badge">● Demo mode</span>
+        </div>
+
+        <section class="instruction-card" id="instructions">
+
+            <label for="customInstructions">
+                🎨 How should your AI buddy respond?
+            </label>
+
+            <input type="text" id="customInstructions"
+                placeholder="Example: Keep answers short">
+
+            <p>Try: short answers, friendly or uppercase.</p>
+
+        </section>
+
+        <section class="chat-card">
+
+            <div class="chat-card-header">
+
+                <div class="assistant-profile">
+                    <span class="assistant-avatar">D</span>
+
+                    <div>
+                        <h3>Doodle Assistant</h3>
+                        <span>Your AI buddy is ready!</span>
+                    </div>
+                </div>
+
+                <button type="button" id="clearBtn" class="clear-button">
+                    Clear chat
+                </button>
+
+            </div>
+
+            <div id="chatBox" class="chat-box" aria-live="polite"></div>
+
+            <form id="chatForm" class="input-area">
+
+                <input type="text" id="userInput"
+                    placeholder="Type your message here..."
+                    autocomplete="off" required>
+
+                <button type="submit" id="sendBtn" class="send-button">
+                    Send ✨
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="suggestions">
+
+            <h3>Not sure what to ask?</h3>
+
+            <div class="suggestion-list">
+
+                <button type="button" class="suggestion"
+                    data-question="What is Generative AI?">
+                    What is Generative AI?
+                </button>
+
+                <button type="button" class="suggestion"
+                    data-question="Explain Python">
+                    Explain Python
+                </button>
+
+                <button type="button" class="suggestion"
+                    data-question="What is Artificial Intelligence?">
+                    What is AI?
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
