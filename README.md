@@ -58,4 +58,4 @@ Created as part of the Generative AI Internship – Module 03: LLM APIs & Applic
 
 ## Repository
 
-https://github.com/ashkatrivedi6-arch/D
+https://github.com/ashkatrivedi6-arch/Doodle-AI
